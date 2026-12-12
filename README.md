@@ -2,6 +2,8 @@
 
 Automated quantitative trading system for stocks and crypto. Scans 500+ stocks and 33 crypto coins, detects hot assets using momentum, volume anomalies, Reddit buzz, and insider buying, then executes trades through Interactive Brokers (IB Gateway/TWS) with full risk management. Crypto trades 24/7.
 
+[Architecture guide](ARCHITECTURE.md) · [System overview](#how-it-works) · [Configuration](#configuration)
+
 ## What It Does
 
 1. **Scans 500+ stocks and 33 crypto coins** for momentum, volume spikes, Reddit buzz, and insider buying
